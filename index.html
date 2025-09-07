@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sportivo Amistad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sportivo Amistad</h1>
+    <p>Pasión, equipo y compromiso</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Sidebar izquierda -->
+    <div class="sidebar">
+      <div class="card">
+        <h2>Próximo Partido</h2>
+        <p><strong><span class="celeste">Sportivo Amistad</span> vs Tigre</strong></p>
+        <p>Domingo 31 de Agosto - 16:00 hs</p>
+        <p>Cancha 1</p>
+      </div>
+
+      <div class="card fixture">
+        <h2>Fixture</h2>
+        <ul>
+          <li>Fecha 1: <span class="celeste">Sportivo Amistad</span> 0 - 0 La Mara</li>
+          <li>Fecha 2: <span class="celeste">Sportivo Amistad</span> 2 - 1 El Botta</li>
+          <li>Fecha 3: <span class="celeste">Sportivo Amistad</span> 0 - 2 Tigre</li>
+          <li>Fecha 4: <span class="celeste">Sportivo Amistad</span> vs FullDent</li>
+        </ul>
+        <button onclick="abrirModal()" aria-controls="fixtureModal" aria-expanded="false" id="fixtureBtn">Ver Fixture Completo</button>
+      </div>
+
+      <div class="card">
+        <h2>Tabla de Posiciones</h2>
+        <table>
+          <tr><th>#</th><th>Equipo</th><th>Pts</th></tr>
+          <tr><td>1</td><td><span class="celeste">Sportivo Amistad</span></td><td>3</td></tr>
+          <tr><td>2</td><td>Kiosquin Rock</td><td>3</td></tr>
+          <tr><td>3</td><td>Hay Equipo</td><td>3</td></tr>
+          <tr><td>4</td><td>FullDent</td><td>3</td></tr>
+          <tr><td>5</td><td>La Mara</td><td>3</td></tr>
+          <tr><td>6</td><td>Fletes El Zurdo</td><td>1</td></tr>
+          <tr><td>7</td><td>Suburbio</td><td>1</td></tr>
+          <tr><td>8</td><td>El Botta</td><td>0</td></tr>
+          <tr><td>9</td><td>El Atletico</td><td>0</td></tr>
+          <tr><td>10</td><td>Tigre</td><td>0</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+      <h2>Noticias del Equipo</h2>
+
+      <article>
+        <img src="https://www.fcbarcelona.com/fcbarcelona/photo/2019/01/03/54eea752-4db5-4005-9b24-f5b22b9729a2/31-RM-FCB-GOL-Messi-Optimized.JPG" alt="Descripción de la imagen" class="noticia-imagen" />
+        <h3><span class="celeste">FECHA 3: DERROTA FRENTE A TIGRE EN UN PARTIDO TRABADO.</span></h3>
+        <p>Por una nueva fecha del torneo, Sportivo Amistad enfrentó a Tigre en un partido muy disputado, que terminó en derrota por 2 a 0. El encuentro comenzó con un buen planteo del equipo, mostrando orden, posesión y generando algunas situaciones claras en los primeros minutos. Durante gran parte del primer tiempo, Sportivo se mostró más sólido y mejor parado que el rival.
+
+Sin embargo, a los 15 minutos, Tigre aprovechó una contra con el equipo mal posicionado y logró abrir el marcador. En la misma jugada, uno de nuestros jugadores fue expulsado por una protesta desmedida hacia el árbitro, lo que significó un golpe anímico y táctico para el equipo.
+
+Con un jugador menos, Sportivo intentó reacomodarse, pero Tigre supo aprovechar la ventaja numérica y estiró la diferencia cerca de los 25 minutos del primer tiempo. A pesar del esfuerzo y la entrega de los jugadores, el equipo no pudo revertir el resultado en la segunda mitad.
+
+El cuerpo técnico y el plantel ya trabajan pensando en el próximo compromiso, con el objetivo de corregir errores y seguir creciendo como equipo.</p>
+      </article>
+
+      <article>
+        <img src="https://imagenes.elpais.com/resizer/v2/VRXQNL35JRALRDWMUZ2Q3Z5DVE.jpg?auth=7dcd313e34fd2c5d51a32e9a0a0cedaa8fc60f4703fed2e6db3710087426db25&width=1200&height=675&smart=true" alt="Descripción de la imagen" class="noticia-imagen" />
+        <h3><span class="celeste">FECHA 2: VICTORIA CLAVE EN UN PARTIDO INTENSO Y DE LUCHA CONSTANTE.</span></h3>
+        <p>En la segunda fecha, el equipo dominó el partido de principio a fin, destacando un excelente trabajo en equipo. Rápidamente abrimos el marcador con un tiro libre magistral de Jonatan Giménez que adelantó al equipo. El rival mostró un juego muy brusco, pero la presión constante de nuestros delanteros permitió que Daniel Deheza anotara el segundo gol, tras una serie de rebotes que nos favorecieron. A pesar de la agresividad del adversario y la falta de intervención arbitral, el equipo mantuvo la calma y siguió generando oportunidades.
+
+Sin embargo, en medio de un tumulto provocado por las protestas a las constantes faltas recibidas, Nicolás Pereyra fue expulsado, lo que condicionó el resto del partido. A pesar de esto, seguimos buscando el gol y creando chances, aunque no logramos concretarlas. En los últimos 10 minutos, el rival intensificó la presión para meternos atrás y, tras un error defensivo, consiguieron descontar, complicándonos el cierre del encuentro.</p>
+      </article>
+
+      <article>
+        <img src="https://phantom-marca.unidadeditorial.es/b038e3b2b5527586d0768667ffe7f7f5/resize/828/f/jpg/assets/multimedia/imagenes/2023/07/30/16906737616083.jpg" alt="Descripción de la imagen" class="noticia-imagen" />
+        <h3><span class="celeste">FECHA 1: ARRANCAMOS EL TORNEO CON UN EMPATE COMPLICADO Y MUCHA GARRA.</span></h3>
+        <p>En la primera fecha, nuestro equipo enfrentó un partido muy complejo y disputado. Desde el inicio, mostramos gran intensidad y generamos múltiples oportunidades claras de gol, pero no pudimos concretar ninguna. A los 10 minutos del segundo tiempo, la situación se complicó aún más cuando Maximiliano Fernández fue expulsado, dejándonos con un jugador menos por el resto del encuentro. A pesar de la desventaja numérica, el equipo mantuvo la concentración y la solidaridad defensiva para no perder el control del juego. Finalmente, el partido terminó en empate, llevándonos un punto valioso. Este resultado nos deja con la convicción de seguir trabajando para mejorar la efectividad y poder transformar las oportunidades en goles en las próximas fechas.</p>
+      </article>
+
+    </main>
+</div>
+
+<!-- Modal para imagen -->
+<div id="modalImagen" class="modal-imagen" onclick="cerrarImagen(event)">
+  <img id="imagenGrande" src="" alt="Imagen ampliada">
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-contact">
+      <p>Contáctanos</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.wa.me/3536575979" target="_blank" aria-label="Whatsapp" class="icon-link">
+        <img src="https://img.icons8.com/?size=100&id=16733&format=png&color=FFFFFF" alt="WhatsApp">
+      </a>
+      <a href="https://www.instagram.com/sportivoamistad" target="_blank" aria-label="Instagram" class="icon-link">
+        <img src="https://img.icons8.com/?size=100&id=32309&format=png&color=FFFFFF" alt="Instagram">
+      </a>
+    </div>
+  </div>
+<div class="footer-sponsors">
+  <p>NUESTROS SPONSORS</p>
+  <div class="sponsor-logos">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+  </div>
+</div>
+</footer>
+
+  <!-- MODAL DEL FIXTURE -->
+  <div id="fixtureModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="cerrarModal()">&times;</span>
+      <h3>Fixture Completo - Sportivo Amistad</h3>
+      <table class="fixture-table">
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Día</th>
+            <th>Partido</th>
+            <th>Resultado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>10/08</td>
+            <td><span class="celeste">Sportivo Amistad</span> vs La Mara</td>
+            <td><span class="empate">0 - 0</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>17/08</td>
+            <td><span class="celeste">Sportivo Amistad</span> vs El Botta</td>
+            <td><span class="ganado">2 - 1</span></td>
+          </tr>
+    <tr>
+      <td>3</td>
+      <td>24/08</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Tigre</td>
+      <td><span class="derrota">0 - 2</span></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>31/08</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Despensa Don Carlos</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>07/09</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Full Dent</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>14/09</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Kiosquin Rock</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>21/09</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Suburbio</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>28/09</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Hay Equipo</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>05/10</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs El Atletico</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>12/10</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Tigre</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>14/09</td>
+      <td><span class="celeste">Sportivo Amistad</span> vs Kiosquin Rock</td>
+      <td><span class="programado">Por Jugarse</span></td>
+    </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
